@@ -30,6 +30,10 @@ The blocks are styled for the UCF WordPress block theme (UCF/ucf-wordpress-block
 1. Download the latest release from GitHub (https://github.com/UCF/ucf-content-blocks-plugin/releases) and unzip it into `wp-content/plugins/`.
 2. Activate the plugin under **Plugins**.
 
+= Composer installation =
+1. With UCF's Packagist (https://ucf.github.io/ucf-packagist/) in the site's `repositories`, run `composer require ucf/ucf-content-blocks-plugin`.
+2. Activate the plugin under **Plugins**.
+
 = WP CLI installation =
 1. `wp plugin install https://github.com/UCF/ucf-content-blocks-plugin/archive/main.zip --activate`.
 
