@@ -3,7 +3,7 @@
  * Plugin Name: UCF Content Blocks
  * Plugin URI: https://github.com/UCF/ucf-content-blocks-plugin
  * Description: General content blocks for UCF sites, built from the UCF React component library (UCF/ucf-react-component-library).
- * Version: 0.0.0
+ * Version: 1.0.0-alpha.1
  * Requires at least: 6.6
  * Requires PHP: 8.1
  * Author: UCF Web Communications

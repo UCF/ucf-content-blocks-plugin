@@ -2,7 +2,7 @@
 Contributors: ucfwebcom
 Requires at least: 6.6
 Tested up to: 6.8
-Stable tag: 0.0.0
+Stable tag: 1.0.0-alpha.1
 Requires PHP: 8.1
 License: GPLv3 or later
 License URI: https://www.gnu.org/licenses/gpl-3.0.html
@@ -41,6 +41,10 @@ Requires WordPress 6.6 and PHP 8.1.
 
 
 == Changelog ==
+
+= 1.0.0-alpha.1 =
+* First release of the `ucf-content` blocks: Section, Highlight, Hero, Card, Section Nav and Quick Links.
+* Blocks built from `@ucf/components` v1.0.0-alpha.2.
 
 = 0.0.0 =
 * Plugin set up as the release repo for the `ucf-content` blocks. No blocks released yet.
