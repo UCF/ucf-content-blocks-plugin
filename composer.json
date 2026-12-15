@@ -1,8 +1,19 @@
 {
     "name": "ucf/ucf-content-blocks-plugin",
-    "description": "General content blocks for UCF sites.",
+    "description": "General content blocks for UCF sites, built from the UCF React component library (UCF/ucf-react-component-library).",
     "type": "wordpress-plugin",
     "license": "GPL-3.0-or-later",
+    "homepage": "https://github.com/UCF/ucf-content-blocks-plugin",
+    "authors": [
+        {
+            "name": "UCF Web Communications",
+            "homepage": "https://www.ucf.edu/"
+        }
+    ],
+    "support": {
+        "issues": "https://github.com/UCF/ucf-content-blocks-plugin/issues",
+        "source": "https://github.com/UCF/ucf-content-blocks-plugin"
+    },
     "require": {
         "php": ">=8.1",
         "composer/installers": "~1.0"

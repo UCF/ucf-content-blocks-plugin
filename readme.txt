@@ -31,7 +31,7 @@ The blocks are styled for the UCF WordPress block theme (UCF/ucf-wordpress-block
 2. Activate the plugin under **Plugins**.
 
 = Composer installation =
-1. With UCF's Packagist (https://ucf.github.io/ucf-packagist/) in the site's `repositories`, run `composer require ucf/ucf-content-blocks-plugin`.
+1. Run `composer require ucf/ucf-content-blocks-plugin`. The package is on Packagist (https://packagist.org/packages/ucf/ucf-content-blocks-plugin).
 2. Activate the plugin under **Plugins**.
 
 = WP CLI installation =
